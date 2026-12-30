@@ -4,6 +4,7 @@ An API guide and runnable examples for **Seed TTS 3.0**, ByteDance's text-to-spe
 
 ## Related Projects
 
+- [Seed TTS 3.0 API on Hugging Face](https://huggingface.co/Muapi/Seed-TTS-3.0-API) — model card, pricing and OpenAPI file
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [Seed TTS 3.0 on MuAPI](https://muapi.ai/seed-tts-api) — Landing page for the Seed TTS 3.0 API.
 - [Text-to-Speech-API](https://github.com/Anil-matcha/Text-to-Speech-API) — compare every text-to-speech endpoint on Muapi.
